@@ -1,0 +1,39 @@
+<html>
+ <head>
+ <title>Information</title>
+ <script language="javascript">
+  function hilight(tid){
+   tid1=document.getElementById(tid);
+   tid1.style.backgroundColor="red";
+   }
+   function normal(tid){
+    tid1=document.getElementById(tid);
+	tid1.style.backgroundColor="cyan";
+	}
+	</script>
+	</head>
+	<body>
+	<table width="180" height="120">
+	<tr bgcolor="cyan">
+	  <td id="comp" onmouseover="hilight('comp')" onmouseout="normal('comp')">
+	  <a href="erp_rptcompany.jsp" target="_blank" style="text-decoration:none">Company Information</a>
+	  </td>
+	  </tr>
+	  <tr bgcolor="cyan">
+	  <td id="newopen" onmouseover="hilight('newopen')" onmouseout="normal('newopen')">
+	  <a href ="erp_rptnewopen.jsp" target="_blank" style="text-decoration:none">New Openings Info.</a>
+</td>
+</tr>
+<tr bgcolor="cyan">
+<td id ="regd" onmouseover="hilight('regd')" onmouseout="normal('regd')">
+<a href="erp_rptuser.jsp" target="_blank" style="text-decoration:none">User Information</a>
+</td>	
+</tr>
+<tr bgcolor="cyan">
+<td id="app" onmouseover="hilight('app')" onmouseout="normal('app')">
+<a href="erp_rptapplication.jsp" target="_blank" style="text-decoration:none">Application Information</a>
+</td>
+</tr>
+</table>
+</body>
+</html>

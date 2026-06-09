@@ -1,0 +1,95 @@
+<html>
+  <head>
+  <title>COMPANY PROFILE</title>
+  <style type="text/css">
+ input[type="text"],[type="email"],select{
+    width:300px;
+	height:30px;
+	background-color:cyan;
+	border-radius:6px;
+	border-style:ridge;
+}
+.largeBtn{
+	width:150px;
+	height : 40px;
+	background-color :maroon;
+	color : white;
+	border-radius :8px;
+}
+	</style>
+	<script language="javascript">
+	function goback(){
+	window.close();
+	}
+  </script>
+  </head>
+  <body bgcolor = "yellow">
+  <table width="100%">
+      <tr height="70" bgcolor="maroon">
+	  <td width="70" align="center"><img src="back.jpeg" width="30px" height="30px" onclick="goback()"></td>
+	     <td align="center" valign="middle">
+		   <font color="white" size="6"> e-Recruitment Portal</font>
+		 </td>
+	  </tr>
+  </table>
+  <form name="f3" action="erp_companys.jsp" method="get">
+  <center>
+  <font face="copperplate gothic" color="red" size= "6">Company Profile</font>
+  <br><br>
+  <table width = "600" border = "0">
+     <tr>
+	 <td>Registration Number :</td>
+	 <td><input type = "text" name = "txtRegNo" title="Enter your Registration Number" placeholder="Enter unique Registration Number" required autocomplete="on"><font color="red">*</font></td>
+	 <td rowspan ="5" colspan="2" align="center">
+	 </td>
+	 </tr>
+	 <tr>
+	 <td>Company Name :</td>
+	 <td><input type = "text" name = "txtCname" title="Enter your Company Name" placeholder="ALL UPPER CASE"required autocomplete="on"><font color="red">*</font></td>
+	 </tr>
+	 <tr>
+	 <td>Head of Company :</td>
+	 <td><input type = "text" name = "txthoc" title="Enter Head of Company" required autocomplete="on"placeholder="Enter head of Company"></td>
+	 </tr>
+	 <td>Locality :</td>
+	  <td><input type = "text" name = "txtloc" title="Enter your Locality" autocomplete="on"placeholder="Enter your Locality"></td>
+	  </tr>
+	  <tr>
+	  <td>City :</td> 
+	  <td><input type = "text" name = "txtcity" title="Enter your City" required autocomplete="on"placeholder="Enter your City"></td>
+	  </tr>
+	  <tr>
+	  <td>State/U.Territory: </td>
+	  <td><select name ="cmbstate">
+          <option value ="">_Select_</option>
+		  <option value ="Assam">Assam</option>
+		  <option value ="Bihar">Bihar</option>
+		  <option value ="Odisha">Odisha</option>
+		  <option value ="West Bengal">West Bengal</option>
+		  </select><br>
+      </td>
+	  </tr>
+      <tr>
+       <td>Phone No. :</td>
+       <td><input type = "text" name = "txtPno" title="Enter your Phone Number" placeholder="Only in Numbers" required autocomplete="on"><font color="red">*</font></td>
+       </tr>
+	 <tr>
+	 <td>Email id :</td>
+	 <td><input type = "email" name = "mail" title="Enter your email id" required autocomplete="on" placeholder="Enter unique email id"><font color="red">*</font></td><br>
+     </tr>
+     </table>
+	 <br><br>
+     <input type = "Submit" name = "btnsub" value = "Submit" class="largeBtn">
+     <input type = "Reset" name = "btnres" value = "Reset" class="largeBtn"><br><br><br>
+	 <table width="100%">
+      <tr height="70" bgcolor="maroon">
+	     <td align="center" valign="middle">
+		   <font color="white" size="6">Designed by Bibhas</font>
+		 </td>
+	  </tr>
+  </table>
+	 </form>
+  </center>
+  </body>
+ </html>  
+	 

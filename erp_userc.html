@@ -1,0 +1,80 @@
+<html>
+  <head>
+  <title>NEW USER REGISTRATION</title>
+  <style type="text/css">
+ input[type="text"],[type="email"],select,[type="date"],[type="password"]{
+    width:300px;
+	height:30px;
+	background-color:cyan;
+	border-radius:6px;
+	border-style:ridge;
+}
+.largeBtn{
+	width:150px;
+	height : 40px;
+	background-color :maroon;
+	color : white;
+	border-radius :8px;
+}
+	</style>
+  </head>
+  <body bgcolor = "yellow">
+  <table width="100%">
+      <tr height="70" bgcolor="maroon">
+	     <td align="center" valign="middle">
+		   <font color="white" size="6">E-Recruitment Portal</font>
+		 </td>
+	  </tr>
+  </table>
+  <form name="f3" action="erp_users.jsp" method="get">
+  <center>
+  <font face="copperplate gothic" color="red" size= "6">New User Registration</font>
+  <br><br>
+  <table width = "600" border = "0">
+     <tr>
+	 <td>Full Name :</td>
+	 <td><input type="text" name = "txtfname" title="Enter your Full Name" placeholder="ALL UPPERCASE LETTERS" required autocomplete="on"><font color="red">*</font></td>
+	 <td rowspan ="5" colspan="2" align="center">
+	 </td>
+	 </tr>
+	 <tr>
+	 <td>Gender :</td>
+	 <td><input type="radio" name="rdGender" value="Male">Male<br>
+	 <input type="radio" name="rdGender" value="Female">Female</td>
+	 </tr>
+	 <tr>
+	 <td>D.O.Birth :</td>
+	  <td><input type = "date" name = "dtDob" title="Enter your Date of Birth" autocomplete="on" placeholder="Enter your Date of Birth"></td>
+	  </tr>
+	  <tr>
+	 <td>Phone No. :</td>
+	  <td><input type = "text" name = "txtph" title="Enter your Phone Number" autocomplete="off" placeholder="Enter your Phone Number"></td>
+	  </tr>
+	  <tr>
+	  <td>Email id :</td>
+	 <td><input type = "email" name = "mail" title="Enter your email id" required autocomplete="on" placeholder="Enter Unique email id"><font color="red">*</font></td>
+	 </tr>
+	  <tr>
+	 <td>User ID :</td>
+	 <td><input type = "text" name = "txtuid" title="Enter your User ID" required autocomplete="on" placeholder="Enter your Unique ID"><font color="red">*</font></td><br>
+     </tr>
+	 <tr>
+	 <td>Password :</td>
+	 <td><input type="password" name="pwuser" placeholder="Enter your Password"><font color="red">*</font></td>
+	 </tr>
+     </table>
+	 <br><br>
+     <input type = "Submit" name = "btnsub" value = "Submit" class="largeBtn">
+     <input type = "Reset" name = "btnres" value = "Reset" class="largeBtn"><br><br><br>
+	 <table width="100%">
+      <tr height="70" bgcolor="maroon">
+	     <td align="center" valign="middle">
+		   <font color="white" size="6">Designed by Bibhas</font>
+		 </td>
+	  </tr>
+  </table>
+	 </form>
+  </center>
+  </body>
+ </html>  
+	 
